@@ -1,0 +1,86 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+@use "@/assets/css/components/1-main/variables.scss" as *;
+.timer {
+  font-family: var(--satoshi-font);
+  font-weight: 400;
+  color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  &__success {
+    font-size: 24px !important;
+    color: var(--primary);
+    font-weight: 500;
+  }
+  b {
+    font-weight: 700;
+    font-size: 215%;
+    line-height: 90%;
+    margin-right: 4px;
+    min-width: 72px;
+    display: flex;
+    justify-content: center;
+  }
+  span {
+    display: flex;
+    align-items: flex-end;
+    margin-right: 16px;
+    font-size: 26px;
+    line-height: 100%;
+    text-transform: capitalize;
+    &:last-child {
+      margin: 0;
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .timer {
+    span {
+      font-size: 22px;
+    }
+    b {
+      min-width: 64px;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .timer {
+    span {
+      font-size: 18px;
+      margin-right: 10px;
+    }
+    b {
+      min-width: 50px;
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .timer {
+    span {
+      font-size: 16px;
+      margin-right: 10px;
+    }
+    b {
+      min-width: 45px;
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .timer {
+    &__success {
+      font-size: 20px !important;
+    }
+    span {
+      font-size: 12px;
+      margin-right: 8px;
+    }
+    b {
+      min-width: 36px;
+      font-size: 200%;
+    }
+  }
+}
